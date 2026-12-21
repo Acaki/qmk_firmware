@@ -29,21 +29,21 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
      ),
 
     [_GAMING] = LAYOUT_split_4x6_5_wrapper(
-        _______, ________________NUMBER_LEFT________________,                                       ________________NUMBER_RIGHT_______________, TD(SHADOWPLAY),
+        _______, ________________NUMBER_LEFT________________,                                       ________________NUMBER_RIGHT_______________, KC_MUTE,
         KC_TAB,  _________________GAMING_L1_________________,                                       _________________GAMING_R1_________________, KC_DEL,
-        KC_LSFT, _________________GAMING_L2_________________,                                       _________________GAMING_R2_________________, _______,
+        KC_LSFT, _________________GAMING_L2_________________,                                       _________________GAMING_R2_________________, TD(SHADOWPLAY),
         _______, _________________GAMING_L3_________________,                                       _________________GAMING_R3_________________, KC_MINS,
                                     KC_LCTL, KC_SPC,  LT(_LOWER, KC_ESC),                           MO(_RAISE), KC_ENT, _______,
                                              KC_LALT, _______,                                      KC_BSPC, _______
     ),
 
     [_GAMING_S] = LAYOUT_split_4x6_5_wrapper(
-        _______,  ________________NUMBER_LEFT_S______________,                                      ________________NUMBER_RIGHT_______________, TD(SHADOWPLAY),
+        _______,  ________________NUMBER_LEFT_S______________,                                      ________________NUMBER_RIGHT_______________, KC_MUTE,
         KC_GRV,   _________________GAMING_L1S________________,                                      _________________GAMING_R1_________________, KC_DEL,
-        KC_G,     _________________GAMING_L2S________________,                                      _________________GAMING_R2_________________, _______,
+        KC_G,     _________________GAMING_L2S________________,                                      _________________GAMING_R2_________________, TD(SHADOWPLAY),
         KC_B,     _________________GAMING_L3S________________,                                      _________________GAMING_R3_________________, KC_MINS,
-                                    KC_LCTL, KC_SPC,  LT(_LOWER_S, KC_ESC),                         MO(_RAISE), KC_ENT, _______,
-                                             KC_LALT, SH_OS,                                        KC_BSPC, _______
+                                    KC_LCTL, KC_SPC, LT(_LOWER_S, KC_ESC),                          MO(_RAISE), KC_ENT, _______,
+                                             SH_OS,  KC_LALT,                                        KC_BSPC, _______
     ),
 
     [_MOUSE] = LAYOUT_scylla_base_wrapper(

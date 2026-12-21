@@ -9,7 +9,7 @@ enum userspace_custom_keycodes {
     SPAMRC,
     KVMPC1,
     KVMPC2,
-    NEW_SAFE_RANGE  // use "NEWPLACEHOLDER for keymap specific codes
+    NEW_SAFE_RANGE // use "NEWPLACEHOLDER for keymap specific codes
 };
 
 #define MOUSE MO(_MOUSE)
@@ -34,9 +34,8 @@ enum userspace_custom_keycodes {
 #define COLEMAK_HOME_R4 RGUI_T(KC_O)
 #define COLEMAK_HOME_R4A RALT_T(KC_O)
 
-
-#define THUMB_L1 KC_BSPC 
-#define THUMB_L2 LT(_LOWER, KC_SPC) 
+#define THUMB_L1 KC_BSPC
+#define THUMB_L2 LT(_LOWER, KC_SPC)
 #define THUMB_L3 LT(_SYMBL, KC_TAB)
 #define THUMB_R1 MOUSE
 #define THUMB_R2 LT(_RAISE, KC_ENT)
